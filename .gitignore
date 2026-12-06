@@ -1,0 +1,4 @@
+*.key.json
+repo.key.json
+*secret*
+.env
