@@ -1,6 +1,6 @@
 # Kuroha Sources Catalog
 
-Signed source index for **Kuroha Desktop** (`kuroha-sources` pure-Rust + QuickJS engine).
+Signed source index for **Kuroha** (`kuroha-sources` pure-Rust + QuickJS engine).
 
 ## Activation URL
 
